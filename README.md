@@ -247,3 +247,5 @@ If you need help customizing your CV website, feel free to:
 ---
 
 **Happy coding! 🚀**
+
+
